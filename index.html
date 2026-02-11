@@ -1,0 +1,87 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Website Perkenalan</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }body {
+  height: 100vh;
+  overflow: hidden;
+  color: white;
+}
+
+/* Background animasi */
+.background {
+  position: fixed;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(45deg, black, blue, purple, blue, black);
+  background-size: 400% 400%;
+  animation: moveBg 15s ease infinite;
+  z-index: -1;
+}
+
+@keyframes moveBg {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Konten */
+.container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  backdrop-filter: blur(4px);
+}
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  text-shadow: 0 0 15px rgba(255,255,255,0.6);
+}
+
+p {
+  font-size: 1.2rem;
+  max-width: 600px;
+  opacity: 0.9;
+}
+
+.card {
+  margin-top: 30px;
+  padding: 20px 30px;
+  border-radius: 15px;
+  background: rgba(0,0,0,0.4);
+  box-shadow: 0 0 25px rgba(255,0,255,0.4);
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+  </style>
+</head>
+<body>
+  <div class="background"></div>  <div class="container">
+    <h1>Hai, Selamat Datang 👋</h1>
+    <p>
+      Ini adalah website saya, terima kasih telah membuka website
+      milik saya.
+    </p><div class="card">
+  <p><strong>Nama:</strong> lazi dev</p>
+  <p><strong>Tentang:</strong> Website ini hanya untuk memberitahu namaku saja tidak lebih dari itu.</p>
+</div>
+
+  </div>
+</body>
+</html>
